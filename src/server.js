@@ -1,10 +1,12 @@
 import http from 'node:http';
 
+import { jsonHandler } from './middleware/jsonHandler.js';
+
 // função de callback para lidar com as requisições e respostas do servidor
 
-function listener(req, res) {
-  res.writeHead(200, { 'Content-Type': 'text/plain' });
-  res.end('Hello, World!');
+async function listener(req, res) {
+    await jsonHandler(req, res)
+    console.log(req.body);
 }
 
 const server = http.createServer(listener);
