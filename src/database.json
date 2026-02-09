@@ -1,1 +1,14 @@
-{}
+{
+  "table": [],
+  "tickets": [
+    {
+      "id": "c7db4c4a-e72b-4251-99d2-a3720f8a7590",
+      "equipment": "computador",
+      "description": "computador não liga",
+      "user_name": "Carneiro",
+      "status": "open",
+      "created_at": "2026-02-08T23:04:56.707Z",
+      "updated_at": "2026-02-08T23:04:56.707Z"
+    }
+  ]
+}

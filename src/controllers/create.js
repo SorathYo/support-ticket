@@ -1,6 +1,6 @@
 import { randomUUID } from "node:crypto";
 
-export function create(req, res) {
+export function create(req, res, database) {
     const { equipment, description, user_name } = req.body;
     
     const ticket = {
@@ -12,6 +12,8 @@ export function create(req, res) {
         created_at: new Date(),
         updated_at: new Date()
     }
+    database.insert("tickets", ticket);
 
-    return res.end(JSON.stringify(ticket));
+
+    return res.writeHead(201).end(JSON.stringify(ticket));
 }
